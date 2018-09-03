@@ -60,3 +60,4 @@ This page describes the list of supported hooks services.
 | [Typetalk](https://github.com/dragon3/logrus-typetalk-hook) | Hook for logging to [Typetalk](https://www.typetalk.in/) |                                                                                         
 | [SQS-Hook](https://github.com/tsarpaul/logrus_sqs) | Hook for logging to [Amazon Simple Queue Service (SQS)](https://aws.amazon.com/sqs/) |
 | [Rocketrus](https://github.com/miraclesu/rocketrus) | Hook for RocketChat. |
+| [OpsGenie](https://github.com/JackFazackerley/logrus-opsgenie-hook) | Hook for OpsGenie. |
