@@ -40,14 +40,16 @@ This page describes the list of supported hooks services.
 | [MySQL](https://github.com/LyricTian/logrus-mysql-hook) | An asynchronous MySQL Hook |                  
 | [NATS-Hook](https://github.com/rybit/nats_logrus_hook) | Hook for logging to [NATS](https://nats.io) | 
 | [NXLog](https://github.com/affectv/logrus-nxlog-hook) | Hook for logging to [NXLog](https://nxlog.co) |
-| [Octokit](https://github.com/dorajistyle/logrus-octokit-hook) | Hook for logging to github via octokit |                                                                                                         
+| [Octokit](https://github.com/dorajistyle/logrus-octokit-hook) | Hook for logging to github via octokit |
+| [OpsGenie](https://github.com/JackFazackerley/logrus-opsgenie-hook) | Hook for OpsGenie. |                                                                                                         
 | [Papertrail](https://github.com/polds/logrus-papertrail-hook) | Send errors to the [Papertrail](https://papertrailapp.com) hosted logging service via UDP. |                                                     
 | [PostgreSQL](https://github.com/gemnasium/logrus-postgresql-hook) | Send logs to [PostgreSQL](http://postgresql.org) |                                                                                           
 | [Promrus](https://github.com/weaveworks/promrus) | Expose number of log messages as [Prometheus](https://prometheus.io/) metrics |                                                                               
 | [Pushover](https://github.com/toorop/logrus_pushover) | Send error via [Pushover](https://pushover.net) |                                                                                                        
 | [Raygun](https://github.com/squirkle/logrus-raygun-hook) | Hook for logging to [Raygun.io](http://raygun.io/) |                                                                                                  
 | [Redis-Hook](https://github.com/rogierlommers/logrus-redis-hook) | Hook for logging to a ELK stack (through Redis) |                                                                                             
-| [Rollrus](https://github.com/heroku/rollrus) | Hook for sending errors to rollbar |                    
+| [Rollrus](https://github.com/heroku/rollrus) | Hook for sending errors to rollbar |
+| [Rocketrus](https://github.com/miraclesu/rocketrus) | Hook for RocketChat. |                    
 | [Scribe](https://github.com/sagar8192/logrus-scribe-hook) | Hook for logging to [Scribe](https://github.com/facebookarchive/scribe)|                                                                             
 | [Sentry](https://github.com/evalphobia/logrus_sentry) | Send errors to the Sentry error logging and aggregation service. |                                                                                       
 | [Seq](https://github.com/nullseed/logruseq) | Hook for logging to [Seq](https://getseq.net/) |
@@ -55,11 +57,9 @@ This page describes the list of supported hooks services.
 | [Stackdriver](https://github.com/knq/sdhook) | Hook for logging to [Google Stackdriver](https://cloud.google.com/logging/) |                                                                                     
 | [Sumorus](https://github.com/doublefree/sumorus) | Hook for logging to [SumoLogic](https://www.sumologic.com/)|                                                                                                  
 | [Syslog](https://github.com/sirupsen/logrus/blob/master/hooks/syslog/syslog.go) | Send errors to remote syslog server. Uses standard library `log/syslog` behind the scenes. |                                   
-| [Syslog TLS](https://github.com/shinji62/logrus-syslog-ng) | Send errors to remote syslog server with TLS support. |                                                                                             
+| [Syslog TLS](https://github.com/shinji62/logrus-syslog-ng) | Send errors to remote syslog server with TLS support. |
+| [SQS-Hook](https://github.com/tsarpaul/logrus_sqs) | Hook for logging to [Amazon Simple Queue Service (SQS)](https://aws.amazon.com/sqs/) |                                                                                             
 | [Telegram](https://github.com/rossmcdonald/telegram_hook) | Hook for logging errors to [Telegram](https://telegram.org/) |                                                                                       
 | [TraceView](https://github.com/evalphobia/logrus_appneta) | Hook for logging to [AppNeta TraceView](https://www.appneta.com/products/traceview/) |                                                               
 | [Typetalk](https://github.com/dragon3/logrus-typetalk-hook) | Hook for logging to [Typetalk](https://www.typetalk.in/) |                                                                                         
-| [SQS-Hook](https://github.com/tsarpaul/logrus_sqs) | Hook for logging to [Amazon Simple Queue Service (SQS)](https://aws.amazon.com/sqs/) |
-| [Rocketrus](https://github.com/miraclesu/rocketrus) | Hook for RocketChat. |
-| [OpsGenie](https://github.com/JackFazackerley/logrus-opsgenie-hook) | Hook for OpsGenie. |
 | [Windows Event Log](https://github.com/freman/eventloghook) | Hook for Windows Event Log |
