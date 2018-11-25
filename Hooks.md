@@ -52,7 +52,8 @@ This page describes the list of supported hooks services.
 | [Scribe](https://github.com/sagar8192/logrus-scribe-hook) | Hook for logging to [Scribe](https://github.com/facebookarchive/scribe)|                                                                             
 | [Sentry](https://github.com/evalphobia/logrus_sentry) | Send errors to the Sentry error logging and aggregation service. |                                                                                       
 | [Seq](https://github.com/nullseed/logruseq) | Hook for logging to [Seq](https://getseq.net/) |
-| [Slackrus](https://github.com/johntdyer/slackrus) | Hook for Slack chat. |                             
+| [Slackrus](https://github.com/johntdyer/slackrus) | Hook for Slack chat. |
+| [Splunk](https://github.com/Franco-Poveda/logrus-splunk-hook) | Hook for sending events to [Splunk](https://www.splunk.com/) |                           
 | [Stackdriver](https://github.com/knq/sdhook) | Hook for logging to [Google Stackdriver](https://cloud.google.com/logging/) |                                                                                     
 | [Sumorus](https://github.com/doublefree/sumorus) | Hook for logging to [SumoLogic](https://www.sumologic.com/)|                                                                                                  
 | [Syslog](https://github.com/sirupsen/logrus/blob/master/hooks/syslog/syslog.go) | Send errors to remote syslog server. Uses standard library `log/syslog` behind the scenes. |                                   
