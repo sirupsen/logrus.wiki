@@ -13,6 +13,7 @@ This page describes the list of supported hooks services.
 | [Bugsnag](https://github.com/Shopify/logrus-bugsnag/blob/master/bugsnag.go) | Send errors to the Bugsnag exception tracking service. |                                                                           
 | [ClickHouse](https://github.com/oxgrouby/logrus-clickhouse-hook) | Send logs to [ClickHouse](https://clickhouse.yandex/) |                                                                                       
 | [Discordrus](https://github.com/kz/discordrus) | Hook for logging to [Discord](https://discordapp.com/) |                                                                                                        
+| [Elastic APM](https://godoc.org/go.elastic.co/apm/module/apmlogrus#Hook) | Hook for logging errors to [Elastic APM](https://www.elastic.co/solutions/apm)|
 | [ElasticSearch](https://github.com/sohlich/elogrus) | Hook for logging to ElasticSearch|               
 | [Firehose](https://github.com/beaubrewer/logrus_firehose) | Hook for logging to [Amazon Firehose](https://aws.amazon.com/kinesis/firehose/)                                                                      
 | [Fluentd](https://github.com/evalphobia/logrus_fluent) | Hook for logging to fluentd |                 
