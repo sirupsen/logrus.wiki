@@ -12,6 +12,8 @@ This page describes the list of supported hooks services.
 | [AzureTableHook](https://github.com/kpfaulkner/azuretablehook/) | Hook for logging to Azure Table Storage|                                                                                                       
 | [Bugsnag](https://github.com/Shopify/logrus-bugsnag/blob/master/bugsnag.go) | Send errors to the Bugsnag exception tracking service. |                                                                           
 | [ClickHouse](https://github.com/oxgrouby/logrus-clickhouse-hook) | Send logs to [ClickHouse](https://clickhouse.yandex/) |                                                                                       
+| [Discord Bot Hook
+](https://github.com/outdead/discordbotrus) | Hook for logging to [Discord](https://discordapp.com/) using Discord app |
 | [Discordrus](https://github.com/kz/discordrus) | Hook for logging to [Discord](https://discordapp.com/) |                                                                                                        
 | [Elastic APM](https://godoc.org/go.elastic.co/apm/module/apmlogrus#Hook) | Hook for logging errors to [Elastic APM](https://www.elastic.co/solutions/apm)|
 | [ElasticSearch](https://github.com/sohlich/elogrus) | Hook for logging to ElasticSearch|               
