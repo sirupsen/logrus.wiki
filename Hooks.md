@@ -70,4 +70,5 @@ This page describes the list of supported hooks services.
 | [Tencent Cloud CLS](https://github.com/chuangbo/logruscls) | Hook for [Tencent Cloud CLS](https://intl.cloud.tencent.com/document/product/614) ([zh-CN](https://cloud.tencent.com/document/product/614)) |
 | [TraceView](https://github.com/evalphobia/logrus_appneta) | Hook for logging to [AppNeta TraceView](https://www.appneta.com/products/traceview/) |
 | [Typetalk](https://github.com/dragon3/logrus-typetalk-hook) | Hook for logging to [Typetalk](https://www.typetalk.in/) |
+| [Vkrus](https://github.com/SevereCloud/vkrus) | Hook for logging to [VK](https://vk.com/) |
 | [Windows Event Log](https://github.com/freman/eventloghook) | Hook for Windows Event Log |
