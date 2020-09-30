@@ -1,4 +1,4 @@
-This page describes the list of supported hooks services.                                                
+This page describes the list of known hooks services. The list is provided as is. They are not scrutinized nor reviewed by logrus developers.                                              
 
 | Hook  | Description |                             
 | ----- | ----------- |                             
