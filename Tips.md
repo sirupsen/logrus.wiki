@@ -4,7 +4,7 @@ You can setup the default textformatter to display fulltimestamps like so
 package main
 
 import (
-	log "github.com/Sirupsen/logrus"
+	log "github.com/sirupsen/logrus"
 )
 
 func init() {
