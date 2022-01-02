@@ -60,6 +60,7 @@ This page describes the list of known hooks services. The list is provided as is
 | [Rollrus](https://github.com/heroku/rollrus) | Hook for sending errors to rollbar |
 | [Rocketrus](https://github.com/miraclesu/rocketrus) | Hook for RocketChat. |
 | [Scribe](https://github.com/sagar8192/logrus-scribe-hook) | Hook for logging to [Scribe](https://github.com/facebookarchive/scribe)|
+| [Sentrus](https://github.com/orandin/sentrus) | Send errors to [Sentry](https://sentry.io) (using the latest Sentry SDK: `sentry-go`) |
 | [Sentry](https://github.com/evalphobia/logrus_sentry) | Send errors to the Sentry error logging and aggregation service. |
 | [Seq](https://github.com/nullseed/logruseq) | Hook for logging to [Seq](https://getseq.net/) |
 | [Slackrus](https://github.com/johntdyer/slackrus) | Hook for Slack chat. |
