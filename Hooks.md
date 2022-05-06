@@ -39,6 +39,7 @@ This page describes the list of known hooks services. The list is provided as is
 | [Logrus Bolt Hook](https://github.com/kennykarnama/logrus-bolt-hook) | Hook for logging to boltdb |
 | [Logrusly](https://github.com/sebest/logrusly) | Send logs to [Loggly](https://www.loggly.com/) |
 | [Logstash](https://github.com/bshuster-repo/logrus-logstash-hook) | Hook for logging to [Logstash](https://www.elastic.co/products/logstash) |
+| [Loki](https://github.com/YuKitsune/lokirus) | Hook for logging to [Loki](https://grafana.com/oss/loki/) |
 | [Lumberjackrus](https://github.com/orandin/lumberjackrus) | Hook for logging to the local filesystem  (with logrotate and a file per log level) |
 | [Mail](https://github.com/zbindenren/logrus_mail) | Hook for sending exceptions via mail |
 | [Mattermost](https://github.com/shuLhan/mattermost-integration/tree/master/hooks/logrus) | Hook for logging to [Mattermost](https://mattermost.com/) |
