@@ -79,3 +79,4 @@ This page describes the list of known hooks services. The list is provided as is
 | [Typetalk](https://github.com/dragon3/logrus-typetalk-hook) | Hook for logging to [Typetalk](https://www.typetalk.in/) |
 | [Vkrus](https://github.com/SevereCloud/vkrus) | Hook for logging to [VK](https://vk.com/) |
 | [Windows Event Log](https://github.com/freman/eventloghook) | Hook for Windows Event Log |
+| [Yandex Cloud Logging](https://github.com/DavyJohnes/logrus-yc-hoook) | Hook for logging to [Yandex Cloud Logging](https://cloud.yandex.ru/docs/logging/) |
