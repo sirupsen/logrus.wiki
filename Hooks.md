@@ -45,6 +45,7 @@ This page describes the list of known hooks services. The list is provided as is
 | [Mattermost](https://github.com/shuLhan/mattermost-integration/tree/master/hooks/logrus) | Hook for logging to [Mattermost](https://mattermost.com/) |
 | [Mongodb](https://github.com/weekface/mgorus) | Hook for logging to mongodb |
 | [MongoDB](https://github.com/LyricTian/logrus-mongo-hook) | An asynchronous MongoDB Hook |
+| [MongoDB](https://github.com/geronimo794/go-mongolog) | Hook for logging to MongoDB with [MongoDB Go driver](https://www.mongodb.com/docs/drivers/go/current/) |
 | [MySQL](https://github.com/LyricTian/logrus-mysql-hook) | An asynchronous MySQL Hook |
 | [NATS-Hook](https://github.com/rybit/nats_logrus_hook) | Hook for logging to [NATS](https://nats.io) |
 | [New Relic](https://github.com/abrunner94/rusrelic) | Hook for logging to [New Relic](https://newrelic.com) |
