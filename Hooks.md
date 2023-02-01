@@ -81,3 +81,6 @@ This page describes the list of known hooks services. The list is provided as is
 | [Vkrus](https://github.com/SevereCloud/vkrus) | Hook for logging to [VK](https://vk.com/) |
 | [Windows Event Log](https://github.com/freman/eventloghook) | Hook for Windows Event Log |
 | [Yandex Cloud Logging](https://github.com/DavyJohnes/logrus-yc-hoook) | Hook for logging to [Yandex Cloud Logging](https://cloud.yandex.ru/docs/logging/) |
+| [DingTalk](https://github.com/exexute/logrus-webhook) | Hook for logging to [DingTalk Rebot](https://open.dingtalk.com/document/group/call-robot-api-operations) |
+| [FeiShu](https://github.com/exexute/logrus-webhook) | Hook for logging to [FeiShu Rebot](https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/bot-v3/bot-overview) |
+| [Aliyun SLS](https://github.com/exexute/logrus-webhook) | Hook for logging to [Aliyun SLS](https://help.aliyun.com/document_detail/48869.html) |
