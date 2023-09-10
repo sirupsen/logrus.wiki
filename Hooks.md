@@ -66,6 +66,7 @@ This page describes the list of known hooks services. The list is provided as is
 | [Sentry](https://github.com/evalphobia/logrus_sentry) | Send errors to the Sentry error logging and aggregation service. |
 | [Seq](https://github.com/nullseed/logruseq) | Hook for logging to [Seq](https://getseq.net/) |
 | [Slackrus](https://github.com/johntdyer/slackrus) | Hook for Slack chat. |
+| [logrus-slog-hook](https://github.com/shogo82148/logrus-slog-hook) | migrate path for log/slog package. |
 | [Splunk](https://github.com/Franco-Poveda/logrus-splunk-hook) | Hook for sending events to [Splunk](https://www.splunk.com/) |
 | [Stackdriver](https://github.com/knq/sdhook) | Hook for logging to [Google Stackdriver](https://cloud.google.com/logging/) |
 | [Sumologrus](https://github.com/mmarinm/sumologrus) | Hook for logging to [SumoLogic](https://www.sumologic.com/)|
