@@ -11,20 +11,20 @@ This page describes the list of known hooks services. The list is provided as is
 | [Anexia CloudLog](https://github.com/anexia-it/go-logrus-cloudlog) | Hook for logging to Anexia CloudLog |
 | [Application Insights](https://github.com/jjcollinge/logrus-appinsights) | Hook for logging to [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/) |
 | [AzureTableHook](https://github.com/kpfaulkner/azuretablehook/) | Hook for logging to Azure Table Storage |
-| [Bugsnag](https://github.com/Shopify/logrus-bugsnag/blob/master/bugsnag.go) | Send errors to the Bugsnag exception tracking service. |
+| [Bugsnag](https://github.com/Shopify/logrus-bugsnag/blob/master/bugsnag.go) | Send errors to the [Bugsnag](https://www.bugsnag.com) exception tracking service. |
 | [ClickHouse](https://github.com/oxgrouby/logrus-clickhouse-hook) | Send logs to [ClickHouse](https://clickhouse.yandex/) |
 | [Datadog Log](https://github.com/bin3377/logrus-datadog-hook) | Hook for logging to [Datadog](https://www.datadoghq.com/) over HTTP endpoint |
 | [Discord Bot Hook](https://github.com/outdead/discordbotrus) | Hook for logging to [Discord](https://discordapp.com/) using Discord app |
 | [Discordrus](https://github.com/kz/discordrus) | Hook for logging to [Discord](https://discordapp.com/) |
 | [Elastic APM](https://godoc.org/go.elastic.co/apm/module/apmlogrus#Hook) | Hook for logging errors to [Elastic APM](https://www.elastic.co/solutions/apm)|
 | [ElasticSearch](https://github.com/sohlich/elogrus) | Hook for logging to ElasticSearch|
-| [ElasticSearch (with the official client)](https://github.com/go-extras/elogrus) | Hook for logging to ElasticSearch|
+| [ElasticSearch (with the official client)](https://github.com/go-extras/elogrus) | Hook for logging to [ElasticSearch](https://www.elastic.co/products/elasticsearch)|
 | [Firehose](https://github.com/beaubrewer/logrus_firehose) | Hook for logging to [Amazon Firehose](https://aws.amazon.com/kinesis/firehose/) |
-| [Fluentd](https://github.com/evalphobia/logrus_fluent) | Hook for logging to fluentd |
+| [Fluentd](https://github.com/evalphobia/logrus_fluent) | Hook for logging to [fluentd](https://www.fluentd.org) |
 | [Go-Slack](https://github.com/multiplay/go-slack) | Hook for logging to [Slack](https://slack.com) |
 | [Graylog](https://github.com/gemnasium/logrus-graylog-hook) | Hook for logging to [Graylog](http://graylog2.org/) |
 | [Hiprus](https://github.com/nubo/hiprus) | Send errors to a channel in hipchat. |
-| [Honeybadger](https://github.com/agonzalezro/logrus_honeybadger) | Hook for sending exceptions to Honeybadger |
+| [Honeybadger](https://github.com/agonzalezro/logrus_honeybadger) | Hook for sending exceptions to [Honeybadger](https://www.honeybadger.io) |
 | [InfluxDB](https://github.com/Abramovic/logrus_influxdb) | Hook for logging to influxdb |
 | [Influxus](http://github.com/vlad-doru/influxus) | Hook for concurrently logging to [InfluxDB](http://influxdata.com/) |
 | [Journalhook](https://github.com/wercker/journalhook) | Hook for logging to `systemd-journald` |
@@ -43,8 +43,8 @@ This page describes the list of known hooks services. The list is provided as is
 | [Lumberjackrus](https://github.com/orandin/lumberjackrus) | Hook for logging to the local filesystem  (with logrotate and a file per log level) |
 | [Mail](https://github.com/zbindenren/logrus_mail) | Hook for sending exceptions via mail |
 | [Mattermost](https://github.com/shuLhan/mattermost-integration/tree/master/hooks/logrus) | Hook for logging to [Mattermost](https://mattermost.com/) |
-| [Mongodb](https://github.com/weekface/mgorus) | Hook for logging to mongodb |
-| [MongoDB](https://github.com/LyricTian/logrus-mongo-hook) | An asynchronous MongoDB Hook |
+| [Mongodb](https://github.com/weekface/mgorus) | Hook for logging to [MongoDB](https://www.mongodb.com) |
+| [MongoDB](https://github.com/LyricTian/logrus-mongo-hook) | An asynchronous [MongoDB](https://www.mongodb.com) Hook |
 | [MongoDB](https://github.com/geronimo794/go-mongolog) | Hook for logging to MongoDB with [MongoDB Go driver](https://www.mongodb.com/docs/drivers/go/current/) |
 | [MySQL](https://github.com/LyricTian/logrus-mysql-hook) | An asynchronous MySQL Hook |
 | [NATS-Hook](https://github.com/rybit/nats_logrus_hook) | Hook for logging to [NATS](https://nats.io) |
@@ -59,11 +59,11 @@ This page describes the list of known hooks services. The list is provided as is
 | [Raygun](https://github.com/squirkle/logrus-raygun-hook) | Hook for logging to [Raygun.io](http://raygun.io/) |
 | [Redactrus](https://github.com/whuang8/redactrus) | Redact sensitive information from your logs |
 | [Redis-Hook](https://github.com/rogierlommers/logrus-redis-hook) | Hook for logging to a ELK stack (through Redis) |
-| [Rollrus](https://github.com/heroku/rollrus) | Hook for sending errors to rollbar |
+| [Rollrus](https://github.com/heroku/rollrus) | Hook for sending errors to [Rollbar](https://rollbar.com) |
 | [Rocketrus](https://github.com/miraclesu/rocketrus) | Hook for RocketChat. |
 | [Scribe](https://github.com/sagar8192/logrus-scribe-hook) | Hook for logging to [Scribe](https://github.com/facebookarchive/scribe)|
 | [Sentrus](https://github.com/orandin/sentrus) | Send errors to [Sentry](https://sentry.io) (using the latest Sentry SDK: `sentry-go`) |
-| [Sentry](https://github.com/evalphobia/logrus_sentry) | Send errors to the Sentry error logging and aggregation service. |
+| [Sentry](https://github.com/evalphobia/logrus_sentry) | Send errors to the Sentry](https://sentry.io) error logging and aggregation service. |
 | [Seq](https://github.com/nullseed/logruseq) | Hook for logging to [Seq](https://getseq.net/) |
 | [Slackrus](https://github.com/johntdyer/slackrus) | Hook for Slack chat. |
 | [logrus-slog-hook](https://github.com/shogo82148/logrus-slog-hook) | migrate path for log/slog package. |
